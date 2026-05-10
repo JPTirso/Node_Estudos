@@ -1,0 +1,23 @@
+{
+  "name": "node_estudo",
+  "version": "1.0.0",
+  "description": "primeiro projeto aprendendo sobre o node.js",
+  "homepage": "https://github.com/JPTirso/Node_Estudo#readme",
+  "bugs": {
+    "url": "https://github.com/JPTirso/Node_Estudo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JPTirso/Node_Estudo.git"
+  },
+  "license": "ISC",
+  "author": "JPTirso",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start:dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
