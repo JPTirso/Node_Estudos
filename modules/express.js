@@ -18,6 +18,19 @@ app.get("/users", async (req, res) => {
   res.status(200).json(users);
 });
 
+app.get("/users/:id", async(req, res) =>{
+  try{
+    const id = req.params.id;
+
+    const userid = await UserModel.findById(id)
+
+    return res.status(200).json(userid);
+  }
+  catch (error){
+    return res.status(500).send(error.message)
+  }
+} )
+
 app.post("/users", async (req, res) => {
   try {
     const user = await UserModel.create(req.body);
